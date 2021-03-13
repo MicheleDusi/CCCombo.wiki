@@ -1,4 +1,3 @@
-# Basic Functionalities
 In this first chapter of the guide, we'll se how to use **CCCombo** with its basic functionalities. You'll learn how to declare parameters, what types of expressions are allowed and you'll see some examples of operators and applications.
 
 ## Parameters declarations
