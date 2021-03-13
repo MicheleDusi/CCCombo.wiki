@@ -88,7 +88,7 @@ b = -5
 ```
 
 ### Errors to avoid
-First, please note that **CCCombo** does not follow the *imperative paradigm* of programing languages. A variable declaration is not exacly an assignment, thus **you can't declare the same variable more than once**.
+First, please note that **CCCombo** does not follow the *imperative paradigm* of programming languages. A variable declaration is not exacly an assignment, thus **you can't declare the same variable more than once**.
 Likewise, there's no "re-assignment" or "reuse" of the same variable with a different value.\
 This input will return an error:
 #### Input
