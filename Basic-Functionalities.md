@@ -91,9 +91,9 @@ b = -5
 ```
 
 ### Errors to avoid
-**CCCombo** it's **not** a programming language of to the *imperative paradigm* family, and even if the two syntaxes are similar, *a declaration statement is not an assignement*.
+**CCCombo** it's **not** a programming language of to the *imperative paradigm* family, and even if the two syntaxes are similar, *a declaration statement is not an assignment*.
 
-Thus, you cannot re-declare a parameter thinking to change its value with a re-assignement. For example, this input will give an error:
+Thus, you cannot re-declare a parameter thinking to change its value with a re-assignment. For example, this input will give an error:
 #### Input
 ```python
 c = 1
@@ -102,7 +102,7 @@ c = 2  # Error! Used the same identifier twice
 b = c  # = 1
 ```
 
-On the other hand, **CCCombo** it's neither an "equations solver" (yet). It's important to *avoid loops when declaring parameters**: recursive expressions are not allowed (yet).\
+On the other hand, **CCCombo** it's neither an "equations solver" (yet). It's important to *avoid loops when declaring parameters*: recursive expressions are not allowed (yet).\
 For example, this:
 #### Input
 ```python
